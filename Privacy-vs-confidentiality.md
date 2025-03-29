@@ -180,3 +180,82 @@ For each issue, propose ITGC controls to fix it. Consider:
 - **Confidentiality issues stem from weak access controls and encryption gaps.**
 - **SOX, PCI DSS, and ISO 27001 require access restrictions, encryption, and logging.**
 
+----
+# XYZ Corp IT General Controls (ITGC) Case Study
+
+## Overview
+XYZ Corp, a multinational financial services firm, is undergoing an ITGC compliance audit. The company handles sensitive financial records, customer data, and payment transactions. Recent security assessments have identified critical risks that need remediation to meet compliance standards, including **SOX, PCI DSS, and ISO 27001**.
+
+## Security Challenges
+
+1. **Unauthorized Data Sharing**
+   - Employees have unnecessary access to customer personal information (PII).
+2. **Weak Access Controls**
+   - Financial reports stored on a shared drive are accessible to all employees.
+3. **Unencrypted Payment Data**
+   - Credit card transaction logs are stored in plaintext.
+4. **Lack of Audit Trails**
+   - No tracking of who accesses customer financial records.
+
+## Exercise 1: Privacy vs. Confidentiality Issues
+For each issue, determine whether it is a **privacy issue** or a **confidentiality issue**, and provide justification.
+
+## Exercise 2: Compliance Framework Mapping
+Match each issue to relevant standards:
+- **SOX**: Internal controls for financial reporting
+- **PCI DSS**: Protection of payment card data
+- **ISO 27001**: Information security management
+
+## Exercise 3: Risk Mitigation Plan
+For each issue, propose ITGC controls, including:
+- **Role-Based Access Control (RBAC)**
+- **Encryption of Sensitive Data**
+- **Audit Logging Implementation**
+- **Periodic Access Reviews**
+
+## ITGC Implementation Plan
+
+### 1. Unauthorized Data Sharing
+- **Compliance Impact**: ISO 27001 (A.9.4.1), SOX (Section 404)
+- **Solution**: Implement RBAC, define access policies, and enforce quarterly access reviews.
+
+### 2. Weak Access Controls
+- **Compliance Impact**: SOX (Section 302), ISO 27001 (A.9.2)
+- **Solution**: Restrict shared drive access, enforce MFA, and audit access logs.
+
+### 3. Unencrypted Payment Data
+- **Compliance Impact**: PCI DSS (Requirement 3), ISO 27001 (A.10)
+- **Solution**: Implement AES-256 encryption, enforce TLS 1.2+, and introduce tokenization.
+
+### 4. Lack of Audit Trails
+- **Compliance Impact**: SOX (Section 404), PCI DSS (Requirement 10), ISO 27001 (A.12.4)
+- **Solution**: Implement SIEM for centralized logging, enable log retention, and set up real-time alerts.
+
+## ITGC Policy Framework
+
+### 1. Access Control Policy
+- Implement RBAC & MFA
+- Conduct quarterly access reviews
+- Enforce separation of duties
+
+### 2. Data Encryption Policy
+- AES-256 for stored data
+- TLS 1.2+ for data in transit
+- HSM for key management
+
+### 3. Audit Logging & Monitoring Policy
+- Centralized SIEM logging
+- Log retention per compliance standards
+- Real-time monitoring & alerts
+
+## Compliance Audit Checklist
+| Control Area | Requirement | Compliance (✔/✘) | Comments |
+|-------------|------------|------------------|----------|
+| Access Control | RBAC implemented? | | |
+| Encryption | Data encrypted at rest? | | |
+| Logging & Monitoring | Centralized SIEM logging? | | |
+
+## Summary
+This case study outlines ITGC security challenges, compliance requirements, and remediation strategies to align XYZ Corp with **SOX, PCI DSS, and ISO 27001** standards.
+
+
