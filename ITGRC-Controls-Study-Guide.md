@@ -55,7 +55,3 @@
 - **Automation**: Leveraging automation tools to streamline ITGRC processes.
 - **Real-Time Monitoring**: Implementing real-time monitoring for proactive risk management.
 - **Integration with Business Processes**: Ensuring ITGRC is integrated with overall business processes for better alignment and efficiency.
-
----
-
-Feel free to copy this format into your GitHub Wiki. If you need any further customization or additional sections, let me know!
