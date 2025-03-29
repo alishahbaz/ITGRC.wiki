@@ -1,6 +1,3 @@
-Sure, here's the content formatted for a GitHub wiki in Markdown mode:
-
-```markdown
 # IT Governance, Risk, and Compliance (ITGRC)
 
 IT Governance, Risk, and Compliance (ITGRC) encompasses various frameworks and regulations, each with its own set of controls. Below is a list of common ITGRC controls categorized under key domains:
@@ -95,4 +92,3 @@ These align with various frameworks like SOX, PCI DSS, ISO 27001, NIST, HIPAA, G
 - Data protection impact assessments (DPIA)
 - Consent management
 - Encryption and pseudonymization of personal data
-```
